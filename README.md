@@ -93,6 +93,11 @@ The app is configured to build with Vite and can be deployed to Vercel.
 `vercel.json` points to the local `dist/` output.
 
 
+## License
+
+This project is licensed under the MIT License.
+See [LICENSE](./LICENSE) for details.
+
 ## Acknowledgments
 
 done with google antigravity
