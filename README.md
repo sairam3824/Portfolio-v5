@@ -100,8 +100,7 @@ See [LICENSE](./LICENSE) for details.
 
 ## Acknowledgments
 
-done with google codex
+done with google antigravity
 
----
-Last updated: April 2026
+
 
