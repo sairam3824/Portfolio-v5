@@ -92,7 +92,10 @@ You can update the following files to replace or refine portfolio data:
 The app is configured to build with Vite and can be deployed to Vercel.
 `vercel.json` points to the local `dist/` output.
 
+
 ## Acknowledgments
 
 done with google antigravity
+
+Built with love by Portfolio-v5
 
