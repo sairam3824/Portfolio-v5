@@ -83,6 +83,7 @@ export const profileDetails = {
 
 export const siteMetadata = {
     siteUrl: "https://test.dev",
+    title: 'Sairam Maruri | Portfolio-v5 ',
     applicationName: "Test Portfolio V5",
     defaultTitle: `${profileDetails.name} | ${profileDetails.shortRole}`,
     defaultDescription:
