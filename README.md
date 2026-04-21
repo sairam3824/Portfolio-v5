@@ -97,5 +97,6 @@ The app is configured to build with Vite and can be deployed to Vercel.
 
 done with google antigravity
 
-Built with love by Portfolio-v5
+---
+Last updated: April 2026
 
