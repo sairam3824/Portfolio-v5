@@ -100,7 +100,7 @@ See [LICENSE](./LICENSE) for details.
 
 ## Acknowledgments
 
-done with google antigravity
+Built with OpenAi Codex
 
 
 
